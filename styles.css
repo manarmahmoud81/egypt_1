@@ -1,0 +1,28 @@
+body{
+  background-color:peachpuff;
+  font-family:Arial, Helvetica, sans-serif
+}
+h1{
+  color:black;
+  font-size:50px;
+  font-family:"Times New Roman", Times, serif;
+}
+nav uL{
+  background-color:babyblue;
+  border-style:solid;
+  border-width:2px;
+  padding:20px;
+}
+img{
+  border-radius:30px;
+}
+table,th,td{
+  border-style:solid;
+  background-color:rgb(159, 159, 60);
+}
+p{
+  font-size:20px;
+  font-family:"Times New Roman", Times, serif;
+  color:blue;
+  padding-top:20 ;
+}
